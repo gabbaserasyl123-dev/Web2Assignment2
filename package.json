@@ -2,7 +2,7 @@
   "name": "web2assignment2",
   "version": "1.0.0",
   "description": "",
-  "main": "pp.js",
+  "main": "app.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
@@ -12,5 +12,13 @@
   "type": "commonjs",
   "dependencies": {
     "express": "^5.3.0"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gabbaserasyl123-dev/Web2Assignment2.git"
+  },
+  "bugs": {
+    "url": "https://github.com/gabbaserasyl123-dev/Web2Assignment2/issues"
+  },
+  "homepage": "https://github.com/gabbaserasyl123-dev/Web2Assignment2#readme"
 }
