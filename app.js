@@ -1,10 +1,13 @@
 const express = require("express");
+const logger = require("./middleware/logger");
 const profileRoutes = require("./routes/profileRoutes");
 
 const app = express();
 const PORT = 3000;
 
 app.use(express.json());
+app.use(logger);
+
 app.use("/api/profiles", profileRoutes);
 
 app.listen(PORT, () => {
